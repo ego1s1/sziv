@@ -3,3 +3,5 @@ version.h
 *.d
 *.o
 sxiv
+.zig-cache/
+zig-out/
