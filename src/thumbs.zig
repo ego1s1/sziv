@@ -1,4 +1,4 @@
-const sxiv = @import("sxiv.zig");
+const sziv = @import("sziv.zig");
 const ImageRef = @import("image.zig").ImageRef;
 const Win = @import("window.zig").Win;
 
@@ -11,7 +11,7 @@ pub const Thumb = struct {
 };
 
 pub const Thumbs = struct {
-    files: []sxiv.FileInfo = &.{},
+    files: []sziv.FileInfo = &.{},
     thumbs: []Thumb = &.{},
     sel: *usize,
     initnext: usize = 0,
@@ -36,7 +36,7 @@ pub const Thumbs = struct {
         _ = self;
     }
 
-    pub fn init(files: []sxiv.FileInfo, sel: *usize, win: *Win) Thumbs {
+    pub fn init(files: []sziv.FileInfo, sel: *usize, win: *Win) Thumbs {
         return .{
             .files = files,
             .sel = sel,
@@ -77,14 +77,14 @@ pub const Thumbs = struct {
         _ = on;
     }
 
-    pub fn moveSelection(self: *Thumbs, dir: sxiv.Direction, cnt: i32) bool {
+    pub fn moveSelection(self: *Thumbs, dir: sziv.Direction, cnt: i32) bool {
         _ = self;
         _ = dir;
         _ = cnt;
         return false;
     }
 
-    pub fn scroll(self: *Thumbs, dir: sxiv.Direction, page: bool) bool {
+    pub fn scroll(self: *Thumbs, dir: sziv.Direction, page: bool) bool {
         _ = self;
         _ = dir;
         _ = page;

@@ -1,4 +1,4 @@
-const sxiv = @import("sxiv.zig");
+const sziv = @import("sziv.zig");
 const Win = @import("window.zig").Win;
 
 // opaque cgimage pointer
@@ -26,7 +26,7 @@ pub const Img = struct {
     x: f32 = 0,
     y: f32 = 0,
 
-    scalemode: sxiv.ScaleMode = .down,
+    scalemode: sziv.ScaleMode = .down,
     zoom: f32 = 1.0,
 
     checkpan: bool = false,
@@ -47,7 +47,7 @@ pub const Img = struct {
         return .{ .win = win };
     }
 
-    pub fn load(self: *Img, file: *const sxiv.FileInfo) bool {
+    pub fn load(self: *Img, file: *const sziv.FileInfo) bool {
         _ = self;
         _ = file;
         return false;
@@ -62,7 +62,7 @@ pub const Img = struct {
         _ = self;
     }
 
-    pub fn fitWin(self: *Img, sm: sxiv.ScaleMode) bool {
+    pub fn fitWin(self: *Img, sm: sziv.ScaleMode) bool {
         _ = self;
         _ = sm;
         return false;
@@ -98,25 +98,25 @@ pub const Img = struct {
         return false;
     }
 
-    pub fn pan(self: *Img, dir: sxiv.Direction, d: i32) bool {
+    pub fn pan(self: *Img, dir: sziv.Direction, d: i32) bool {
         _ = self;
         _ = dir;
         _ = d;
         return false;
     }
 
-    pub fn panEdge(self: *Img, dir: sxiv.Direction) bool {
+    pub fn panEdge(self: *Img, dir: sziv.Direction) bool {
         _ = self;
         _ = dir;
         return false;
     }
 
-    pub fn rotate(self: *Img, deg: sxiv.Degree) void {
+    pub fn rotate(self: *Img, deg: sziv.Degree) void {
         _ = self;
         _ = deg;
     }
 
-    pub fn flip(self: *Img, dir: sxiv.FlipDir) void {
+    pub fn flip(self: *Img, dir: sziv.FlipDir) void {
         _ = self;
         _ = dir;
     }

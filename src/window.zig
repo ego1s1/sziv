@@ -1,4 +1,4 @@
-const sxiv = @import("sxiv.zig");
+const sziv = @import("sziv.zig");
 
 pub const bar_l_len: usize = 512;
 pub const bar_r_len: usize = 64;
@@ -83,7 +83,7 @@ pub const Win = struct {
         _ = title;
     }
 
-    pub fn setCursor(self: *Win, cursor: sxiv.Cursor) void {
+    pub fn setCursor(self: *Win, cursor: sziv.Cursor) void {
         _ = self;
         _ = cursor;
     }
